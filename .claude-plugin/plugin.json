@@ -1,0 +1,8 @@
+{
+  "name": "ui5-skills",
+  "version": "1.0.0",
+  "description": "SAP UI5 OData V2 application patterns — app shell, BaseController, filter bar with cascade VHD, pagination, detail page modes, file upload",
+  "author": {
+    "name": "devel"
+  }
+}

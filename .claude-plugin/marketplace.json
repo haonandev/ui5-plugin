@@ -1,0 +1,10 @@
+{
+  "name": "ui5-local",
+  "owner": { "name": "devel" },
+  "plugins": [
+    {
+      "name": "ui5-skills",
+      "source": "./"
+    }
+  ]
+}
